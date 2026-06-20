@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+psycopg[binary]
+python-dotenv
+langchain-huggingface
+langchain-community
+langchain-classic
+langgraph
+langgraph-checkpoint-postgres
+pydantic
+httpx
+duckduckgo-search
+playwright
